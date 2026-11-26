@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.nixosModules.AvellConfiguration = { pkgs, config, ... }:
+  flake.nixosModules.AvellConfiguration = { pkgs, pkgs-unstable, config, ... }:
     {
       # import any other modules from here
       imports = [
