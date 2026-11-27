@@ -99,7 +99,7 @@
           enable32Bit = true;
         };
         nvidia = {
-          package = config.boot.kernelPackages.nvidiaPackages.stable;
+          package = config.boot.kernelPackages.nvidiaPackages.legacy_580;
           modesetting.enable = true;
           powerManagement.enable = true;
           nvidiaSettings = true;
@@ -214,7 +214,7 @@
         zsh = {
           enable = true;
           shellInit = ''
-                    export ZDOTDIR="$HOME/.config/zsh"
+            export ZDOTDIR="$HOME/.config/zsh"
           '';
           enableGlobalCompInit = false;
         };
